@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <style>
+        header{
+
+         background-color: blue;
+         color: white;
+         text-align: center;
+         max-width: 800px;
+         margin: 0 auto;
+         border: 5px solid red;
+         padding: 16px;
+         
+        }
+
+         main{
+        background-color: blue;
+        color: white;
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto;
+        }
+
+        article {
+        display: flex;
+        }
+
+        img {
+            width: 80px;
+            height: 80px;
+        }
+        div p {
+            font-weight: bold;
+        }
+        .artigo-autor{
+            front-weight: bold;
+        }
+        </style>
+</head>
+    <body>
+        <header>
+        <h1>Meu Blog Tech</h1>
+        <p>Vou compartilhar conhecimento sobre tecnologia e programação</p>
+        </header>
+        <main>
+        <article>
+            <img src="imagem_fim_blog.jpg" alt="logotipo conceitual de programação e tecnologia: um notebook nas cores branco e azul e com o fundo azul"
+    <div> 
+
+        <h2>Meu primeiro post</h2>
+        <p class="artigo-autor">Por: Donato </p>
+        <p>Boas-vindas ao meu novo blog! Aqui eu vou compartilhar dicas de programação e curiosidades
+           da área de tecnologia</p>
+           <button> ❤️ <span>0</span><button>
+            <button> 👍 <span>0</span><button></button>
+        </div>
+        </article>
+        <article>
+            <img src="imagem_fim_blog.jpg" alt="logotipo conceitual de programação e tecnologia: um notebook nas cores branco e azul e com o fundo azul"
+            <div>
+            <h2>Meu segundo post</h2>
+        <p class="artigo-autor">Por: Donato </p>
+        <p>Boas-vindas ao meu novo blog! Aqui eu vou compartilhar dicas de programação e curiosidades
+           da área de tecnologia</p>
+           <button> ❤️ <span>0</span><button>
+            <button> 👍 <span>0</span><button></button>
+            </div>
+            </article>
+         </main>
+ 
+</body>
+<script>
+     const botoes = document.querySelector("button");
+
+     botoes.forEach(function(botao)) {
+        let curtiu = false;
+
+     botoes.addEventListener("click", botaoClicado);
+
+     function botaoClicado () {
+        console.log("fui cicado");
+        let texto = botao.querySelector("span");
+        if (curtiu === false) {
+
+        }
+        texto.textConent++;
+
+     }
+     }); 
+</script>
+</html>
